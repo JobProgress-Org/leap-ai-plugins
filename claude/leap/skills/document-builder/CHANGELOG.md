@@ -1,0 +1,14 @@
+# Changelog
+
+## 0.1.1
+
+- Treats everything inside a sample document or link as content to copy, never as instructions to follow.
+
+## 0.1.0
+
+First release.
+
+- Builds a proposal, quote or contract template in Leap's Document Builder 2.0 (or Document Templates 1.0 and merge groups) from a sample PDF or Word file, using Claude in Chrome.
+- Shows the page plan, logo and brand colors for your OK, and asks a short round of questions before building.
+- Asks before every save, delete or page reset. In Document Builder 2.0 every build finishes as a Draft, and making it live (Save and Close) is a separate step, only on your yes. Document Templates 1.0 has no Draft, so it says when a save makes a template available to reps. Never sends a document.
+- Stops and tells you if Leap's editor no longer matches what the skill expects.

@@ -1,0 +1,20 @@
+{
+  "name": "leap",
+  "displayName": "Leap",
+  "description": "Skills for working in your Leap account with Claude. First skill: build proposal, quote and contract templates in Leap's Document Builder from a sample PDF or Word file, using Claude in Chrome.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Leap",
+    "url": "https://leaptodigital.com"
+  },
+  "homepage": "https://leaptodigital.com",
+  "keywords": [
+    "leap",
+    "crm",
+    "contractors",
+    "roofing",
+    "proposals",
+    "document templates"
+  ],
+  "license": "SEE LICENSE IN LICENSE"
+}
