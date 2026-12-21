@@ -157,7 +157,7 @@ Smart fields are standalone components: they can't sit inline inside a text bloc
 
 ## Per-page build loop (prevents reflow cascades)
 
-1. Go to the page, or add one with **Add Page ▸ New Blank Page**. Run `helpers.js` again, and confirm which page is showing (`L.where()` and the highlighted page number).
+1. Go to the page, or add one with **Add Page ▸ New Blank Page**. Run the helpers (`references/helpers.md`) again, and confirm which page is showing (`L.where()` and the highlighted page number).
 2. Rebuilding an existing page? Show the user which page it is and **ask before clearing it** (`editor-scripting.md`, Clear the page).
 3. Re-apply the page CSS rules (Company Logo size, table rules).
 4. Build the header, then the body, then the pinned footer last. On a tight page, measure after each big part (a table, the terms) so you catch overflow before it cascades.

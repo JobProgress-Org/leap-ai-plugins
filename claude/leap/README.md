@@ -31,7 +31,7 @@ How it works:
 - No MCP servers, hooks, agents or background programs.
 - Claude reads your sample file in its own code-execution sandbox (PDF and office tools).
 - In your Leap tab, Claude clicks and types in the Document Builder and runs small JavaScript snippets that add
-  content to the open editor (`skills/document-builder/scripts/helpers.js`). Saving always uses Leap's own Save
+  content to the open editor (`skills/document-builder/references/helpers.md`). Saving always uses Leap's own Save
   buttons. Nothing is sent to any service other than Leap, in your own browser session.
 
 ## Support

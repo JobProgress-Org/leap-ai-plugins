@@ -20,10 +20,10 @@ Purpose: the JavaScript that builds pages inside the Leap template editors, its 
 2. Open the **Smart Fields** panel once (the helpers read field labels from it).
 3. If you are using real company details, set them in one short call first:
    `window.LEAP_CO={name:'…',llc:'…',phone:'(555) 555-0142',tel:'+15555550142',email:'office@example.com',addr:'…'}`
-4. Read `scripts/helpers.js` and run its whole content as **one** call in the builder tab. Stripping its comments first is fine; don't change the code itself.
+4. Open `references/helpers.md` and run its code block as **one** call in the builder tab. Stripping its comments first is fine; don't change the code itself.
    - It returns `ok: …` with the smart field count, whether placeholder company details are in use, and the start of the page that is showing.
    - It returns `STOP: …` when the editor hooks it needs are missing. Stop there (see the box above).
-5. **Run `helpers.js` again** after every Save, every page switch and every reload. The editor reloads after a Save, and handles to the old editor silently do nothing.
+5. **Run the helpers again** after every Save, every page switch and every reload. The editor reloads after a Save, and handles to the old editor silently do nothing.
 
 If fields were added before the Smart Fields panel was opened, their label is just the code. Fix them by going through the page's smart fields and setting `data-smart-field-label` from the panel's text.
 
@@ -36,13 +36,13 @@ If fields were added before the Smart Fields panel was opened, their label is ju
   await new Promise(function(r){ setTimeout(r, 2500); });
   'now on: ' + document.querySelector('iframe.gjs-frame').contentDocument.body.innerText.slice(0, 40)
   ```
-- **One page per call.** A script that clicked through several pages with waits and edited each one failed. Click one page button, run `helpers.js` again, run a short script for that page, and repeat.
+- **One page per call.** A script that clicked through several pages with waits and edited each one failed. Click one page button, run the helpers again, run a short script for that page, and repeat.
 - **Check which template is open** (the name box at top left) before editing, especially after the user has clicked around in the same tab.
 - Keep each return value short (a status line or a few numbers).
 - **Never return URLs or lists of links.** A return shaped like `key=value&key=value` comes back as `[BLOCKED: Cookie/query string data]`. Plain `=`, `&`, `?` and code using `.list` are fine.
 - The **same editor instance** serves every page: the pagination buttons swap the wrapper's content. **Page CSS is per page**, though: a rule set with `L.ed.Css.setRule` while page 3 shows is not part of page 2's CSS. Set each page's rules while that page is showing.
 
-### A3. What `helpers.js` defines (`window.L`)
+### A3. What the helpers define (`window.L`)
 
 | Helper | What it adds |
 |---|---|
@@ -65,7 +65,7 @@ If fields were added before the Smart Fields panel was opened, their label is ju
 | `L.nextPage()` | Clicks the builder's next-page button |
 | `L.wrap()` | The current page's wrapper |
 
-Example page skeleton (one call, after `helpers.js` returned `ok`):
+Example page skeleton (one call, after the helpers returned `ok`):
 ```js
 (()=>{ var w=L.wrap();
   var head=L.sec(w,{padding:'20px 40px 0'}); L.logo(head);
@@ -79,7 +79,7 @@ Don't uppercase email addresses. Build each page's own header on top of these: a
 
 ### A4. Recipes
 
-All of these run inside an IIFE after `helpers.js`. Use `var ed=L.ed;` at the top.
+All of these run inside an IIFE after the helpers. Use `var ed=L.ed;` at the top.
 
 **Clear the page you are on (only after the user said yes, see SKILL.md safety rules):**
 ```js

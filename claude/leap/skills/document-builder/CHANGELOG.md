@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+
+- The editor helpers now ship as a reference (`references/helpers.md`) instead of a script file. Claude runs the same code, so nothing changes for you.
+- Adds the Leap icon to the plugin.
+
 ## 0.1.1
 
 - Treats everything inside a sample document or link as content to copy, never as instructions to follow.

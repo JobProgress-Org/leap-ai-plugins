@@ -97,7 +97,7 @@ Follow `references/reading-the-sample.md`: extract the wording and render the pa
 
 ## Step 3: Editor self-check (before any scripting)
 
-- **2.0:** open the template in the builder, open the **Smart Fields** panel once, then run `scripts/helpers.js` in that tab (`references/editor-scripting.md`, A1). It must return `ok: …`.
+- **2.0:** open the template in the builder, open the **Smart Fields** panel once, then run the helpers from `references/helpers.md` in that tab (`references/editor-scripting.md`, A1). It must return `ok: …`.
 - **1.0:** run the Part B self-check in `references/editor-scripting.md`. It must return `ok: …`.
 - **If either returns `STOP`**, or the builder's screens don't match this skill, stop and tell the user: "Leap's editor has changed. Please build this by hand or contact Leap Support. (Nothing has been saved.)" Don't look for other ways in.
 
@@ -105,7 +105,7 @@ Follow `references/reading-the-sample.md`: extract the wording and render the pa
 
 1. **Start or copy.** New: **Settings ▸ Templates ▸ Documents 2.0 ▸ Start Building**, which opens the Documents tab; then **Create New ▸ Start A Custom Document** (from scratch) or **Customize A Leap Template** (`references/builder-2-editor.md`, Getting there). Existing: read its status on its card first; a Draft → ask to **Save As…** a working copy and work on it; an Active template → build a new Draft that recreates it from its Preview (safety rule 3). Name the template in the box at the top left.
 2. **Theme.** Set Brand color and Heading color from the confirmed brand colors (`references/builder-2-editor.md`, Theme and styling). If the sample has a page frame, set **Page Design ▸ Frame** and its **Accent Color** (it only colors the frame).
-3. **Helpers.** Set the company details (real or placeholder) and run `scripts/helpers.js`. Run it again after every Save, page switch and reload.
+3. **Helpers.** Set the company details (real or placeholder) and run the helpers (`references/helpers.md`). Run them again after every Save, page switch and reload.
 4. **Static pages, one at a time**, with the per-page build loop (`references/builder-2-editor.md`): confirm the page, ask before clearing it, set page CSS, build header → body → pinned footer, wait, measure with `L.bottoms()`, tighten if needed.
    - Cover: the user's sample, or the **standard cover page** when there is none (`references/layouts-and-design.md`).
    - Component choices, images, logo, smart fields: `references/builder-2-editor.md`.
@@ -137,7 +137,7 @@ Open `references/builder-1-and-merge-groups.md` and follow its golden rules. In 
 |---|---|
 | `references/reading-the-sample.md` | Step 2, always: reading the PDF / Word file, logo and brand colors, page map, wording rules |
 | `references/editor-scripting.md` | Before running **any** code in a Leap tab: the self-check, JavaScript tool rules, helper list, recipes (page CSS, measuring, watermark, swapping components), 1.0 model editing |
-| `scripts/helpers.js` | Run it (don't paraphrase it) at Step 3 and after every Save, page switch or reload in 2.0 |
+| `references/helpers.md` | Run its code block (don't paraphrase it) at Step 3 and after every Save, page switch or reload in 2.0 |
 | `references/builder-2-editor.md` | Any 2.0 build: components, which one to use, images and logo, page rules, smart field codes, the per-page loop, drag-and-drop tips |
 | `references/layouts-and-design.md` | Cover pages, pinned footers, clickable phone / email / address, corner shapes, image watermarks, checklist and form pages |
 | `references/tables-and-pricing.md` | Any table with Number / Formula / Include columns, Total / Deposit / Balance rows, cash vs card totals, group headings in a table |

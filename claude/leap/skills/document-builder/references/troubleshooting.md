@@ -27,8 +27,8 @@ Purpose: symptom-to-fix list for things that go wrong while building (Chrome too
 
 ## Saving
 
-- **Not sure the save happened:** screenshot right after clicking Save (look for "Saving…" or the success toast), run `helpers.js` again, read back a value you changed, and check the address bar shows `templateId=`.
-- **Helpers do nothing after a Save:** the editor reloaded. Run `helpers.js` again.
+- **Not sure the save happened:** screenshot right after clicking Save (look for "Saving…" or the success toast), run the helpers (`references/helpers.md`) again, read back a value you changed, and check the address bar shows `templateId=`.
+- **Helpers do nothing after a Save:** the editor reloaded. Run the helpers (`references/helpers.md`) again.
 - **"You have some unsaved changes…" after a save:** it can appear anyway. Choose **Close Without Saving** only when you've confirmed the save.
 - **1.0: the change is gone after reload:** a Save click sometimes doesn't stick. Ask before saving again, then reload and re-check.
 

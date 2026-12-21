@@ -1,7 +1,26 @@
+# Editor helpers (Document Builder 2.0)
+
+The code block below is the helper library for Document Builder 2.0 (`window.L`). It is kept as text in this
+reference; nothing here runs on its own.
+
+**How to use it:** open a Documents 2.0 template in the builder and open the **Smart Fields** panel once. Then copy
+the whole code block, exactly as written, and run it as **one** call with the Claude in Chrome JavaScript tool in that
+tab. Stripping its comments first is fine; don't change the code itself.
+
+- It returns `ok: …` with the smart field count, whether placeholder company details are in use, and the start of the
+  page that is showing.
+- It returns `STOP: …` when the editor hooks it needs are missing. Stop there and tell the user: "Leap's editor has
+  changed. Please build this by hand or contact Leap Support. (Nothing has been saved.)"
+- Run it again after every Save, every page switch and every reload: the editor reloads and old handles silently do
+  nothing.
+
+What it defines and how to use each helper: `references/editor-scripting.md`, A3.
+
+```js
 // Leap Document Builder 2.0: editor helper library (EDITOR SCRIPTING).
 //
 // How to use: open a Documents 2.0 template in the builder, open the Smart Fields panel once,
-// then run this whole file as ONE call with the Claude in Chrome JavaScript tool in that tab.
+// then run this whole block as ONE call with the Claude in Chrome JavaScript tool in that tab.
 // It is a single IIFE, so it is safe to run again; run it again after every Save, page switch
 // or reload (the editor reloads and old handles silently stop working).
 //
@@ -243,7 +262,7 @@
       return txt.slice(0, 60) || '(empty page)';
     },
 
-    // Step to the next page with the builder's own pagination button. Run helpers.js again after it.
+    // Step to the next page with the builder's own pagination button. Run the helpers again after it.
     nextPage: function () {
       var b = document.querySelector('.pagination-controls .pagination-button.next');
       if (!b) return 'no next-page button (one-page template, or the pagination changed)';
@@ -259,3 +278,4 @@
     '; company: ' + (usingPlaceholder ? 'PLACEHOLDER details' : CO.name) +
     '; page starts: ' + L.where().slice(0, 40);
 })();
+```
