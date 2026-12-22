@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- The plugin's id is now `leaptodigital` (it still shows as "Leap"), so the skill's command is `/leaptodigital:document-builder`.
+
 ## 0.2.0
 
 - The editor helpers now ship as a reference (`references/helpers.md`) instead of a script file. Claude runs the same code, so nothing changes for you.
