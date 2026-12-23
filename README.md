@@ -11,5 +11,6 @@ what you need before you start, and what it runs and sends.
 
 This repository holds released versions only. Questions or problems: [Leap Help Center](https://help.leaptodigital.com),
 or contact Leap Support from inside Leap.
+Privacy: [Leap Privacy Policy](https://leaptodigital.com/privacy-policy).
 
 Proprietary: see [LICENSE](LICENSE).

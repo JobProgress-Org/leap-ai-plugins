@@ -6,7 +6,7 @@ Purpose: symptom-to-fix list for things that go wrong while building (Chrome too
 
 - **"failed in the extension"** on the JavaScript, screenshot or find tools, sometimes for minutes: wait 6–15 seconds and retry with a **short** script. A failed call may still have run, so check the state before repeating an edit. Even `1+1` can fail during a bad stretch.
 - **Same code fails on the second run:** a top-level `const`/`let` was left from the first run. Wrap everything in an IIFE (`editor-scripting.md`).
-- **Screenshots keep failing:** verify by reading the editor model and measuring positions, and tell the user you couldn't look visually.
+- **Screenshots keep failing:** verify by reading the editor model and measuring positions, and tell the user you couldn't look visually. If a screenshot was blocked rather than failed, follow safety rule 10 instead.
 - **A click went to the wrong place:** in Leap's job pages, clicking by a found element reference twice landed on the Home logo, which opened the Workcenter and threw away unsaved estimate edits. In the Estimating editor and the job document editor, click by **coordinates from a fresh screenshot**, and take a new screenshot before each click (Leap scrolls these pages on its own after menus open).
 - **Typing went nowhere:** focus was lost and a space scrolled the page. Re-click the field and check it in a screenshot before continuing.
 - **Drags don't land:** the whole window has scrolled (the toolbar sits about 20px higher). Scroll back to the top.
@@ -53,5 +53,5 @@ Purpose: symptom-to-fix list for things that go wrong while building (Chrome too
 | 1.0: content spilled onto a second page | Preview corners show arrows; remove line breaks, then shorten input rows. |
 | 1.0: Filled Property boxes empty in Preview | Preview doesn't fill them; they fill on a job. |
 | 1.0: iframe widget blank in the PDF | Iframes only work on the homeowner's web page. |
-| A script result says `[BLOCKED: Cookie/query string data]` | It returned something shaped like `key=value&key=value` (a URL or link list). Return plain words or numbers instead. |
+| A script result says `[BLOCKED: …]` | Claude in Chrome withheld it. Don't try to get the same value another way: tell the user which check was blocked, then skip it or ask them to check it on screen (safety rule 10). |
 | "Make it live" or Save and Close was clicked by mistake | The template is now Active for every rep and can't go back to Draft. Tell the user right away; they can delete it from its card's ⋮ menu if it shouldn't be live (ask before deleting). |

@@ -8,7 +8,7 @@ Purpose: how to read the user's sample (PDF, Word file or link), pull out the lo
 
 - **PDF:** `pdftotext -layout` for the wording, and `pdftoppm -r 50 -png` (use `-r 110` for a single dense page) to render each page, then look at the PNGs for the layout. Some PDFs extract as broken letters; then copy the wording from the rendered image.
 - **Word (.docx):** convert with `soffice --headless --convert-to pdf`, then treat it like a PDF. The logo and other images are inside the file: unzip it and look in `word/media/`. Offer that file as the logo (still show it and confirm it in setup question 2).
-- **A PDF link the sandbox can't download:** open it in a new browser tab, zoom to 35–75%, step through the pages, and close the tab when you're done.
+- **A PDF link you can't download:** ask the user to download the file and attach it to the chat. Don't fetch it another way.
 - **No sample at all** for a proposal or contract: use the standard cover page (`layouts-and-design.md`). Don't invent a different design.
 - If a tool above isn't available, say so and work from screenshots of the pages the user shares.
 

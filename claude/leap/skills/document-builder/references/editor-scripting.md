@@ -39,7 +39,7 @@ If fields were added before the Smart Fields panel was opened, their label is ju
 - **One page per call.** A script that clicked through several pages with waits and edited each one failed. Click one page button, run the helpers again, run a short script for that page, and repeat.
 - **Check which template is open** (the name box at top left) before editing, especially after the user has clicked around in the same tab.
 - Keep each return value short (a status line or a few numbers).
-- **Never return URLs or lists of links.** A return shaped like `key=value&key=value` comes back as `[BLOCKED: Cookie/query string data]`. Plain `=`, `&`, `?` and code using `.list` are fine.
+- **Never return URLs or lists of links.** If Claude in Chrome withholds a result (it comes back as `[BLOCKED: …]`), don't reshape, split or re-encode it to get the value through: tell the user which check was blocked, then skip it or ask them to check it on screen (safety rule 10).
 - The **same editor instance** serves every page: the pagination buttons swap the wrapper's content. **Page CSS is per page**, though: a rule set with `L.ed.Css.setRule` while page 3 shows is not part of page 2's CSS. Set each page's rules while that page is showing.
 
 ### A3. What the helpers define (`window.L`)

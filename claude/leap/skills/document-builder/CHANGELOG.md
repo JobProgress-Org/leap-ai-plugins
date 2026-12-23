@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2
+
+- If something is blocked (a download, a page, a script result), Claude stops and asks you to do that step.
+- Adds links to Leap's privacy policy and Help Center, and describes what the plugin reads.
+
 ## 0.2.1
 
 - The plugin's id is now `leaptodigital` (it still shows as "Leap"), so the skill's command is `/leaptodigital:document-builder`.
