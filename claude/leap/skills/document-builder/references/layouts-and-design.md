@@ -53,7 +53,7 @@ On colored bands, pass the band's text color (for example `'#ffffff'`) so links 
 - **Builder vs Preview:** in the builder an absolute section is positioned from the page edge, but in Preview from the content area, and anything outside that area is clipped. So `top:0;left:0` looks like the paper corner in the builder but sits at the margin corner in Preview; negative offsets get clipped. Always judge in Preview, and keep a top-left triangle clear of the logo and first line of text.
 - Styling the page itself (the wrapper) does nothing, so page-level backgrounds aren't possible.
 - **Letting the user resize them:** Leap sections only have handles on the left, right and bottom edges, and the height handle writes `min-height`. So give decorations `min-height` and `height:auto`, or height changes won't stick. **Don't give decorations `pointer-events:none`**, or the user can't click to select them. A bottom-anchored triangle grows upward when its bottom handle is dragged down, and grows left when its left handle is dragged left.
-- **Warn the user not to drag them** with the move icon: a drag removed a triangle and set off a reflow across the template. If one goes missing, recreate it instead of hunting for it.
+- **Warn the user not to drag them** with the move button: a drag removed a triangle and set off a reflow across the template. If one goes missing, recreate it instead of hunting for it.
 
 ## Watermark (faded logo behind content)
 

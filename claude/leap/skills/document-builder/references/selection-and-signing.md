@@ -30,7 +30,7 @@ Click **Apply**. The settings are stored in the widget's `data-config` attribute
 ### Limits
 - Summary rows can only sit between Primary Total and Job Price, and they always change Job Price. There's no line below Job Price, and no fee that applies only when the homeowner pays by card. For cash vs card pricing use a table with an Include column (`tables-and-pricing.md`) and keep Selection and Signing for signing.
 - Turning on Payment Terms adds a "Financing options" box tied to the account's **Settings ▸ Financing ▸ Consumer Financing**. If the user's company doesn't offer financing, they turn it off there.
-- On a job, the rep can't select the package, so totals show **REFERENCE.00** until the homeowner selects on their page. **Test Calculation** in the job's Configure Selection and Signing panel previews the homeowner's view, lets you tick a package and upgrades and shows the Estimated Total without affecting the homeowner's experience; **Back To Edit** returns (`preview-and-job-test.md`).
-- Package prices come from the worksheet's **selling price**. A worksheet built from a worksheet template with no prices (or with Enable Selling Price off in its gear menu) shows **REFERENCE.00**.
+- On a job, the rep can't select the package, so totals show **$0.00** until the homeowner selects on their page. **Test Calculation** in the job's Configure Selection and Signing panel previews the homeowner's view, lets you tick a package and upgrades and shows the Estimated Total without affecting the homeowner's experience; **Back To Edit** returns (`preview-and-job-test.md`).
+- Package prices come from the worksheet's **selling price**. A worksheet built from a worksheet template with no prices (or with Enable Selling Price off in its gear menu) shows **$0.00**.
 - Include-table totals don't add to its Estimated Total.
 - With tiers, see `good-better-best.md`.

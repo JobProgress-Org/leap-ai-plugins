@@ -168,5 +168,5 @@ Smart fields are standalone components: they can't sit inline inside a text bloc
 
 - Dragging a Build Tools tile works reliably **onto a blank page** or into empty body space. Drops into existing sections often fail silently, so add non-widget content with the helpers instead.
 - If the whole window has scrolled (the toolbar sits about 20px higher), drags stop landing. Scroll back to the top first.
-- **Don't drag sections with the move icon** to reposition them: Leap treats the section as a block to drop between others, so it can vanish or set off a reflow. Absolutely positioned decorations can't be dragged at all; change their anchor in code.
+- **Don't drag sections with the move handle** to reposition them: Leap treats the section as a block to drop between others, so it can vanish or set off a reflow. Absolutely positioned decorations can't be dragged at all; change their anchor in code.
 - The Build Tools list scrolls inside its own panel. Use the find / scroll tools to reach the **Job Data** tiles (Job Gallery, Dynamic Image, Worksheet Pricing, Selection and Signing).

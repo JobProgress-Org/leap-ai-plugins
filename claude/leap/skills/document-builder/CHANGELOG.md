@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3
+
+- Wording updates in the editor references, and a fix for how Image elements are added in Document Templates 1.0.
+
 ## 0.2.2
 
 - If something is blocked (a download, a page, a script result), Claude stops and asks you to do that step.
@@ -12,7 +16,6 @@
 ## 0.2.0
 
 - The editor helpers now ship as a reference (`references/helpers.md`) instead of a script file. Claude runs the same code, so nothing changes for you.
-- Adds the Leap icon to the plugin.
 
 ## 0.1.1
 
