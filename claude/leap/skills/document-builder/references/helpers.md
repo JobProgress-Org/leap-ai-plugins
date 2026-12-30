@@ -145,7 +145,7 @@ What it defines and how to use each helper: `references/editor-scripting.md`, A3
     },
 
     // Fill-in line. Rep-editable by default; {cust:true} lets the homeowner type; {rep:false} turns rep editing off;
-    // {w:'200px'} width; {after:'ft.'} adds a unit after the line. The zero-width space keeps the line blank
+    // {w:'200px'} width; {after:'ft.'} adds a unit after the line. The line break keeps the line blank
     // (an empty value is replaced by "Enter your text here..." on re-render).
     fill: function (p, label, o) {
       o = o || {};
@@ -153,7 +153,7 @@ What it defines and how to use each helper: `references/editor-scripting.md`, A3
       var at = { 'data-field-role': 'value' };
       if (o.rep !== false) at['data-allow-rep-edit'] = 'true';
       if (o.cust) at['data-allow-customer-input'] = 'true';
-      var val = p.append({ type: 'leap-text-block', attributes: at, components: '\u200b' })[0];
+      var val = p.append({ type: 'leap-text-block', attributes: at, components: '<br>' })[0];
       val.addStyle({ display: 'inline-block', 'min-width': o.w || '160px', 'border-bottom': '1px solid #1a1a1a',
         'min-height': '20px', 'line-height': '20px', 'font-size': '12px', 'vertical-align': 'bottom' });
       if (o.after) L.inl(p, o.after, { 'margin-left': '4px', 'vertical-align': 'bottom' });

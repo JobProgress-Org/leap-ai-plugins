@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.4
+
+- Blank fill-in lines are now kept blank with a line break.
+
 ## 0.2.3
 
 - Wording updates in the editor references, and a fix for how Image elements are added in Document Templates 1.0.

@@ -37,7 +37,7 @@ Purpose: symptom-to-fix list for things that go wrong while building (Chrome too
 | Symptom | Cause and fix |
 |---|---|
 | Lines overlap on the homeowner's page | A text block was created as `text-block` instead of `leap-text-block`. Recreate it. |
-| A blank line shows "Enter your text here…" and wraps | Its value was empty. Use a zero-width space (`L.fill` does). |
+| A blank line shows "Enter your text here…" and wraps | Its value was empty. Put a line break (`<br>`) in it (`L.fill` does). Clicking into a blank line and leaving it empty empties it again, so check before Save and Close. |
 | A field shows `[JOB_INS_DATE_OF_LOSS]` or similar | The job has no value for it. Normal; mention it in the hand-off. |
 | Bullets and paragraphs are different sizes | List items are forced to 14px; give the block 13–14px and a matching `data-font-size`. |
 | Column widths collapsed after a page switch | Use inline-block sections at fixed percentages instead of column rows. |
